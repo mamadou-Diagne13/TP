@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+header {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 15px 30px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+    padding: 5px 0;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px 30px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #ecf0f1;
+}
+
+td.actions form {
+    display: inline;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.bouton:hover {
+    background-color: #1f6391;
+}
+
+.bouton.danger {
+    background-color: #c0392b;
+}
+
+.bouton.danger:hover {
+    background-color: #962d22;
+}
+
+.bouton.gris {
+    background-color: #7f8c8d;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="date"],
+form select {
+    width: 100%;
+    max-width: 400px;
+    padding: 7px;
+    margin-top: 4px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+form button.bouton {
+    margin-top: 18px;
+}
+
+.message {
+    padding: 10px;
+    border: 1px solid;
+}
+
+.message.succes {
+    background-color: #e8f6ec;
+    border-color: #27ae60;
+    color: #1e7e46;
+}
+
+.message.erreur {
+    background-color: #fdecea;
+    border-color: #c0392b;
+    color: #962d22;
+}
